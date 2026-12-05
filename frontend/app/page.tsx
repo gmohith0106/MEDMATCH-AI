@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -595,7 +595,7 @@ export default function LandingPage() {
 
 function AgentWalletDisplay() {
   const [balance, setBalance] = React.useState<number>(0);
-  const agentAddress = "IWOSB3QY3C3OUMV74HMWCY4HN76DBP4EN2SEMAKYK4U4LEINNT64RZFNCU";
+  const agentAddress = "Z3N2K6HIHHAUIV7WMLKU44VEF75EPFAQIZ45EWB2ORTX3I3EG66XROHG2U";
 
   React.useEffect(() => {
     const fetchBalance = async () => {

@@ -83,7 +83,7 @@ export function X402PaymentModal() {
       }
       const sender = accounts[0];
 
-      const rcvr = receiverAddress || 'IWOSB3QY3C3OUMV74HMWCY4HN76DBP4EN2SEMAKYK4U4LEINNT64RZFNCU';
+      const rcvr = receiverAddress || 'Z3N2K6HIHHAUIV7WMLKU44VEF75EPFAQIZ45EWB2ORTX3I3EG66XROHG2U';
 
       // Get params
       const algodToken = '';
