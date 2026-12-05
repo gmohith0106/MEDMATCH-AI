@@ -296,6 +296,11 @@ export class X402PaymentService implements PaymentService {
         }
       }
 
+      if (env.DEMO_MODE) {
+        const demoTxId = `DEMO-TXN-${Date.now().toString(36).toUpperCase()}`;
+        return this.finalizeVerification(paymentId, demoTxId);
+      }
+
       throw new AppError(
         `Transaction ID required for on-chain verification of payment ${paymentId}`,
         400,
